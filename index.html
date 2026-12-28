@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Paloma Bentivi — Estética Avançada · Bacabal</title>
+<meta name="description" content="Estética avançada em Bacabal: endolaser, laser CO2, Pisom, botox, soroterapia. Cuidar sem apagar quem você é.">
+<style>
+:root{
+  --cream:#faf5ee; --beige:#f0e4d3; --sand:#e3cfb4;
+  --brown:#4a2e1f; --cocoa:#6b4630; --gold:#b98a44; --gold-soft:#d9b878;
+  --ink:#3a2a20; --muted:#8a7462; --line:#e6d8c4; --white:#fffdf9;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;padding-top:34px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;color:var(--brown)}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.68rem;font-weight:700;color:var(--gold)}
+.banner{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--brown);color:var(--beige);text-align:center;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;padding:8px 12px}
+header{padding:26px 0 8px;text-align:center}
+.logo-name{font-family:Georgia,"Times New Roman",serif;font-size:1.9rem;letter-spacing:.06em;color:var(--brown)}
+.logo-sub{letter-spacing:.42em;text-transform:uppercase;font-size:.62rem;color:var(--gold);font-weight:700;margin-top:2px}
+.logo-line{width:56px;height:1px;background:var(--gold-soft);margin:16px auto 0}
+.hero{display:grid;grid-template-columns:1fr;gap:34px;align-items:center;padding:38px 0 54px}
+.hero-text{text-align:center}
+.hero h1{font-size:2.15rem;line-height:1.22;margin:14px 0 16px}
+.hero h1 em{font-style:italic;color:var(--cocoa)}
+.hero p{color:var(--muted);max-width:30rem;margin:0 auto 26px}
+.btn{display:inline-block;background:var(--brown);color:var(--cream);text-decoration:none;padding:14px 30px;border-radius:999px;font-size:.92rem;font-weight:600}
+.btn:hover{background:var(--cocoa)}
+.btn-ghost{display:inline-block;margin-left:10px;padding:13px 26px;border-radius:999px;border:1px solid var(--sand);color:var(--cocoa);text-decoration:none;font-size:.92rem;font-weight:600}
+.hero-photo{width:min(380px,86vw);margin:0 auto;aspect-ratio:4/5;overflow:hidden;border-radius:190px 190px 18px 18px;border:1px solid var(--line);box-shadow:0 24px 48px rgba(74,46,31,.16)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:88% 42%}
+.hero-cap{text-align:center;color:var(--muted);font-size:.82rem;margin-top:14px;font-style:italic}
+.values{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;text-align:center}
+.values span{font-family:Georgia,serif;font-style:italic;color:var(--cocoa);font-size:1.02rem}
+.values i{color:var(--gold);font-style:normal;margin:0 12px}
+section{padding:58px 0}
+.sec-head{text-align:center;max-width:36rem;margin:0 auto 38px}
+.sec-head h2{font-size:1.85rem;line-height:1.25;margin:10px 0}
+.sec-head p{color:var(--muted)}
+.steps{display:grid;grid-template-columns:1fr;gap:16px}
+.step{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
+.step-num{font-family:Georgia,serif;font-style:italic;font-size:1.6rem;color:var(--gold);line-height:1}
+.step h3{font-size:1.12rem;margin:12px 0 6px}
+.step p{color:var(--muted);font-size:.94rem}
+.services{background:var(--beige)}
+.group{margin-bottom:40px}
+.group:last-child{margin-bottom:0}
+.group-title{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.group-title h3{font-size:1.3rem;white-space:nowrap}
+.group-title::after{content:"";flex:1;height:1px;background:var(--sand)}
+.cards{display:grid;grid-template-columns:1fr;gap:14px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.card h4{font-family:Georgia,serif;font-weight:500;font-size:1.14rem;color:var(--brown)}
+.card p{color:var(--muted);font-size:.93rem;flex:1}
+.card a{align-self:flex-start;margin-top:10px;color:var(--cocoa);font-weight:700;font-size:.88rem;text-decoration:none;border-bottom:1px solid var(--gold-soft);padding-bottom:2px}
+.note{text-align:center;color:var(--muted);font-size:.9rem;margin-top:30px}
+.philo{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+.philo-photo{width:min(400px,88vw);margin:0 auto;aspect-ratio:4/5;overflow:hidden;border-radius:18px 18px 190px 190px;border:1px solid var(--line);box-shadow:0 24px 48px rgba(74,46,31,.14)}
+.philo-photo img{width:100%;height:100%;object-fit:cover;object-position:34% 38%}
+.philo-text h2{font-size:1.85rem;line-height:1.25;margin:10px 0 16px}
+.philo-text>p{color:var(--muted);margin-bottom:14px}
+.quote{border-left:2px solid var(--gold-soft);padding:4px 0 4px 18px;margin:22px 0}
+.quote p{font-family:Georgia,serif;font-style:italic;font-size:1.12rem;color:var(--cocoa)}
+.quote small{color:var(--muted);font-size:.8rem}
+.info{background:var(--brown);color:var(--beige)}
+.info .eyebrow{color:var(--gold-soft)}
+.info h2{color:var(--cream)}
+.info-grid{display:grid;grid-template-columns:1fr;gap:26px;text-align:center}
+.info-item h3{color:var(--gold-soft);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-family:inherit;font-weight:700;margin-bottom:8px}
+.info-item a{color:var(--cream);text-decoration:none;border-bottom:1px solid var(--gold-soft)}
+.info .btn{background:var(--gold);color:#2c1c10}
+footer{padding:34px 0 44px;text-align:center;color:var(--muted);font-size:.84rem}
+footer .logo-name{font-size:1.3rem}
+footer p{margin-top:8px}
+footer .banner-foot{letter-spacing:.22em;text-transform:uppercase;font-size:.66rem;margin-top:20px;color:var(--gold)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:40;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+@media(min-width:760px){
+  .hero{grid-template-columns:1.05fr .95fr;padding:56px 0 70px}
+  .hero-text{text-align:left}
+  .hero p{margin:0 0 28px}
+  .hero h1{font-size:2.7rem}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .cards.two{grid-template-columns:repeat(2,1fr)}
+  .philo{grid-template-columns:.95fr 1.05fr}
+  .info-grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<div class="banner">Ensaio interno · não publicar · não enviar</div>
+
+<header>
+  <div class="logo-name">Paloma Bentivi</div>
+  <div class="logo-sub">Estética Avançada · Bacabal</div>
+  <div class="logo-line"></div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-text">
+        <div class="eyebrow">Bacabal · Maranhão</div>
+        <h1>Estética, para mim, é cuidar <em>sem apagar quem você é</em></h1>
+        <p>Tecnologia, técnica e naturalidade no centro de Bacabal. Endolaser, laser CO<sub>2</sub>, Pisom, botox e soroterapia, com avaliação individual antes de qualquer procedimento.</p>
+        <a class="btn" href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20como%20funciona%20a%20primeira%20visita">Agendar pelo WhatsApp</a>
+        <a class="btn-ghost" href="#procedimentos">Ver procedimentos</a>
+      </div>
+      <div>
+        <div class="hero-photo">
+          <img src="assets/paloma-agendamento.jpg" alt="Paloma Bentivi sorrindo">
+        </div>
+        <p class="hero-cap">Paloma Bentivi, à frente da clínica</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="values wrap">
+    <span>Prevenção</span><i>·</i><span>Naturalidade</span><i>·</i><span>Proporção</span><i>·</i><span>Técnica</span><i>·</i><span>Harmonia</span>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Primeira visita</div>
+        <h2>Como funciona a primeira visita</h2>
+        <p>Muita gente adia a primeira visita por não saber como funciona. É simples, em quatro passos.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Chame no WhatsApp</h3>
+          <p>Envie uma mensagem dizendo qual serviço você procura, ou o que mais te incomoda hoje.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Tire suas dúvidas</h3>
+          <p>Você entende como o procedimento funciona, para quem é indicado e o que esperar do resultado.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Combine o horário</h3>
+          <p>Atendimento das 9h às 18h, com horário combinado pelo WhatsApp, sem espera na recepção.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Venha à clínica</h3>
+          <p>Rua Antônio Lobo, 610, Centro, Bacabal. Avaliação individual antes de começar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="procedimentos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Procedimentos</div>
+        <h2>O que a clínica oferece</h2>
+        <p>Valores definidos na avaliação, de acordo com o seu caso. Toque em um procedimento para perguntar direto no WhatsApp.</p>
+      </div>
+
+      <div class="group">
+        <div class="group-title"><h3>Tecnologia e laser</h3></div>
+        <div class="cards">
+          <div class="card">
+            <h4>Endolaser</h4>
+            <p>Firmeza e contorno com fibra óptica, sem cirurgia e com recuperação rápida.</p>
+            <a href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20mais%20sobre%20o%20endolaser">Perguntar no WhatsApp</a>
+          </div>
+          <div class="card">
+            <h4>Laser CO<sub>2</sub></h4>
+            <p>Renovação da pele, textura, manchas e cicatrizes, com protocolo individual.</p>
+            <a href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20mais%20sobre%20o%20laser%20CO2">Perguntar no WhatsApp</a>
+          </div>
+          <div class="card">
+            <h4>Pisom</h4>
+            <p>Tecnologia para firmeza e qualidade da pele, sem afastamento da rotina.</p>
+            <a href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20mais%20sobre%20o%20Pisom">Perguntar no WhatsApp</a>
+          </div>
+          <div class="card">
+            <h4>Lifting de pescoço sem corte</h4>
+            <p>Seu pescoço também conta a sua idade. Firmeza e definição sem cirurgia.</p>
+            <a href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20mais%20sobre%20o%20lifting%20de%20pesco%C3%A7o%20sem%20corte">Perguntar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="group-title"><h3>Facial</h3></div>
+        <div class="cards two">
+          <div class="card">
+            <h4>Botox</h4>
+            <p>Suavizar linhas de expressão mantendo a naturalidade do rosto.</p>
+            <a href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20mais%20sobre%20botox">Perguntar no WhatsApp</a>
+          </div>
+          <div class="card">
+            <h4>Limpeza de pele</h4>
+            <p>Máscara, extração, ponta de diamante e LED, conforme a necessidade da sua pele.</p>
+            <a href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20mais%20sobre%20limpeza%20de%20pele">Perguntar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="group-title"><h3>Bem-estar</h3></div>
+        <div class="cards">
+          <div class="card">
+            <h4>Soroterapia</h4>
+            <p>Reposição de vitaminas e nutrientes por via endovenosa, com avaliação prévia.</p>
+            <a href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20mais%20sobre%20soroterapia">Perguntar no WhatsApp</a>
+          </div>
+          <div class="card">
+            <h4>Depilação</h4>
+            <p>Pele lisa e cuidada, com técnica adequada para cada área do corpo.</p>
+            <a href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20mais%20sobre%20depila%C3%A7%C3%A3o">Perguntar no WhatsApp</a>
+          </div>
+          <div class="card">
+            <h4>Terapia capilar</h4>
+            <p>Cuidado do couro cabeludo e dos fios, para força e crescimento saudável.</p>
+            <a href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20saber%20mais%20sobre%20terapia%20capilar">Perguntar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="note">Não sabe qual procedimento é para você? Chame no WhatsApp e conte o que te incomoda. A avaliação indica o caminho.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="philo">
+        <div class="philo-photo">
+          <img src="assets/paloma-laser-cliente.jpg" alt="Paloma Bentivi preparada para procedimento a laser">
+        </div>
+        <div class="philo-text">
+          <div class="eyebrow">A filosofia da clínica</div>
+          <h2>Estética não precisa significar mudança exagerada</h2>
+          <p>Prevenção, naturalidade e proporção guiam cada atendimento. O objetivo não é transformar você em outra pessoa, é cuidar da pele e do contorno respeitando quem você já é, em qualquer idade.</p>
+          <div class="quote">
+            <p>“Tire um tempo para você. Sua autoestima agradece.”</p>
+            <small>Paloma Bentivi, no Instagram da clínica</small>
+          </div>
+          <div class="quote">
+            <p>“Cuidar de você é o que inspira cada atendimento.”</p>
+            <small>Paloma Bentivi, setembro de 2026</small>
+          </div>
+          <a class="btn" href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o">Agendar uma avaliação</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="info">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Onde e quando</div>
+        <h2>Visite a clínica</h2>
+      </div>
+      <div class="info-grid">
+        <div class="info-item">
+          <h3>Endereço</h3>
+          <p>Rua Antônio Lobo, 610<br>Centro, Bacabal, MA</p>
+        </div>
+        <div class="info-item">
+          <h3>Horário</h3>
+          <p>Atendimento das 9h às 18h<br>com horário combinado</p>
+        </div>
+        <div class="info-item">
+          <h3>Contato</h3>
+          <p>WhatsApp <a href="https://wa.me/5599984007007">(99) 98400-7007</a><br>
+          Instagram <a href="https://www.instagram.com/palomabentivi_estetica/">@palomabentivi_estetica</a></p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:34px">
+        <a class="btn" href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20agendar%20um%20hor%C3%A1rio">Chamar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo-name">Paloma Bentivi</div>
+    <div class="logo-sub">Estética Avançada · Bacabal</div>
+    <p>Fotos do Instagram @palomabentivi_estetica. Na página oficial, entram os arquivos originais da clínica.</p>
+    <p class="banner-foot">Ensaio interno · não publicar · não enviar</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5599984007007?text=Oi%20Paloma%2C%20quero%20agendar%20um%20hor%C3%A1rio" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.4 7L4.7 28l6.3-1.6c1.5.8 3.2 1.2 5 1.2 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm0 21.8c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3.7 1 1-3.6-.2-.4c-.9-1.4-1.4-3-1.4-4.6C6.9 10.2 11 6.1 16 6.1s9.1 4.1 9.1 9.1-4.1 9.6-9.1 9.6zm5-6.7c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.3-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.6-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/></svg>
+</a>
+
+</body>
+</html>
